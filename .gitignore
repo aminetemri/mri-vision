@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+data/
+*.zip
+.DS_Store
+*.log
+structure.txt
+yolov8n.pt
+*.pt

@@ -1,0 +1,11 @@
+﻿numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+opencv-python
+pillow
+streamlit
+albumentations
+ultralytics
+pdfplumber
