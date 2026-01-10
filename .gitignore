@@ -9,3 +9,5 @@ data/
 structure.txt
 yolov8n.pt
 *.pt
+models/*.h5
+models/*.pkl
