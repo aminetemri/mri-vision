@@ -1,0 +1,8 @@
+{
+  "logistic_regression": {
+    "test_accuracy": 0.91
+  },
+  "svm_rbf": {
+    "test_accuracy": 0.945
+  }
+}
