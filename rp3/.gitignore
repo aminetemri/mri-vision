@@ -1,0 +1,11 @@
+# model weights and patient data are not pushed
+*.pth
+*.pt
+*.nii
+*.nii.gz
+*.tar
+app/models/
+app/demo/
+app/figures/
+.venv/
+__pycache__/

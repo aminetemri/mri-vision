@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+ultralytics
+nnunetv2
+nibabel
+SimpleITK
+matplotlib
+pandas
+numpy
+pillow
+scipy

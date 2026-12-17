@@ -1,0 +1,5 @@
+{
+ "note": "rp3-detection version 4, after the orientation bug fix. Runs 1 and 2 (before the fix) are invalid.",
+ "A_no_colour_aug": {"precision": 0.9361, "recall": 0.8903, "mAP50": 0.9495, "mAP50_95": 0.7567},
+ "B_default_colour_aug": {"precision": 0.9389, "recall": 0.8837, "mAP50": 0.9463, "mAP50_95": 0.7479}
+}
